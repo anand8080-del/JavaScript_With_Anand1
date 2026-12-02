@@ -36,8 +36,8 @@ console.log(bigNumber+821476n) //to perform any operation with the bigNumber you
 
 //Array
 
-const arr = ["anand","anuuu","radha","anuj","ananya"]  // this is the array in javaScript 
-                                        //take one container and write inside it muktiple values that you want to Store
+const arr = ["anand","anuuuradha","anuj","ananya"]  // this is the array in javaScript 
+                                            //take one container and write inside it muktiple values that you want to Store
 
 // Object 
 const info = {
@@ -71,4 +71,4 @@ console.log(typeof number1)
 
 //the return type of number1 is Symbol
 
-//Non_Primitive Datatypes:Array, object, Function.
+//Non_Primitive Datatypes:Array, object, Function. 

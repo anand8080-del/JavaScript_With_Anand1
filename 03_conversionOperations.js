@@ -3,8 +3,16 @@ let score = "133";
 let valueInNumber = Number(score)  // this is used to convert a value one typt to another type 
                                    // if value is converted into Number but Not Proper Number then O/P is NaN means Not a Number 
 
+                                   
 console.log(typeof valueInNumber)
-console.log(valueInNumber)     
+console.log(valueInNumber)   
+
+let str = "456789";
+
+let valueInInteger = Number(str);
+console.log(typeof valueInInteger);
+console.log(valueInInteger);
+
 
 console.log("++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++")
 
