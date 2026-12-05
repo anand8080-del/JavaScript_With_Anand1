@@ -16,4 +16,9 @@ console.log(NaN==NaN)    // it will Return Fallse
 
 // NaN is the Special Numeric Value that represent a Invalid Mathematical Operations 
 
+//################################################################################################################################
 
+//How To Fix Decimal Calculations 
+let result2 = 45.4567+5678.4567;
+
+console.log(result2.toFixed(2));  // it will take the 2 fixed points After the .
