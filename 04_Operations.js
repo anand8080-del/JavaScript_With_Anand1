@@ -46,7 +46,7 @@ console.log(num*=21)   //same as remaining opearters
 //Unary operators | +, -, !, ~, typeof, void, delete |
 
 
-// In Java: for adding to Strings we need to use cocat method 
+// In Java: for adding to Strings we need to use concat method 
 // In js : We directly use + operator 
 // other Operators not working here becouse only one operator Overloaded in js that is + Operator
 
