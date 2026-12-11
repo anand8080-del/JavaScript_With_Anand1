@@ -21,7 +21,7 @@ console.log(vjk);
 
 
 let num=10;
-let num1 =12;
+let num1 =12;``
 let num3=13;
+console.log(Array.of(num,num1,num3));  // this .of method is used to Create a new Array just you have to pass the Veriables 
 
-console.log(Array.of(num,num1,num3));

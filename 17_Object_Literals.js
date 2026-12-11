@@ -26,3 +26,32 @@ const info = {
 
 console.log(info.age);
 
+const info2 = {
+    name:"Ananad",
+    game:"Cricket",
+    ["age"]:22,
+    Domain:"java developer"
+}
+
+console.log("AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA");
+console.log(info2.age);
+console.log(info2["age"]);
+
+// this 3 is the imporant ways to the Define Objects in an JavaScript
+
+//Now Operations on the Object 
+
+info2.game="HolleyBall";
+
+console.log(info2.game);  // it will change the Actual Object value 
+
+// .freeze method in an Object
+
+// if you want does not chage the value of objects then use this method .freeze
+
+//Object.freeze(info2);
+
+//info2.name="Ananda";
+// console.log(name);  //if you try to change the name then it will throw the:: Exception ReferenceError: name is not defined
+
+

@@ -44,3 +44,8 @@ console.log(convertIntoInteger)
 // with the help of things we have to do convert Operations in js i think this is same as a casting in java
 // as per need we covert this values 
 
+var b = 10;
+
+var b =20;
+
+console.log(b);
