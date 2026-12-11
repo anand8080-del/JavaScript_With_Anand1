@@ -12,8 +12,43 @@ const myObject = {};                 // this is also return the Empty Curley Bra
 // we have also declare the key and value in outside the curley bracess 
 
 myObject.name="Anand";
-myObject.game="Cricket";
+myObject.game="Cricket";    // we also assign the values Dynamically to the objects 
 myObject.id=1;
 
 console.log(myObject);
 
+    // Nested Ojects in an Js 
+
+    const myObj = {
+
+        game:"HolleyBall",
+
+        PersonalInfo: {            // this is Known as a Nested Object in js
+            first_name:"Anand",
+            last_name:"Jagtap",    
+            age:22,
+            salary:34567
+        },
+        accountPassword:"dfghj345678"
+
+    };
+
+    console.log(myObj.PersonalInfo);
+
+    console.log("---------------------------------------------------------------------------------------------------------------");
+       
+    // How to Combine two Objects In js 
+
+    const obj1 = {1:"anand", 2:"samadhan", 3:"rahul"}
+    const obj2 = {4:"shreyaa", 5:"Rahul", 6:"Tushar"}
+
+    // const Obj3 = {obj1, obj2};
+    // console.log(Obj3);   // it will Not give me Proper Output so becouse of this we use .assign method
+    
+    //.assign Method
+
+   const obj4 = {...obj1,...obj2};
+   console.log(obj4)
+
+   const obj5 = Object.assign({},obj1,obj2);
+   console.log(obj5);

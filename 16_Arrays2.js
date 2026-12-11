@@ -7,7 +7,7 @@ const newarr = arr.concat(arr2);   // adding two Strings
 //console.log(newarr);
 
 
-const newaaree = [...arr2,...arr,...newarr];  // this tripple dots is Knwon as a Splice Operator in js 
+const newaaree = [...arr2,...arr,...newarr];  // this tripple dots is Knwon as a Spread Operator in js 
                                               // this also doing Concation of the multiple Arrays 
 
 console.log(newaaree);       
