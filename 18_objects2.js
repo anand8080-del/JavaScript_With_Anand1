@@ -9,5 +9,11 @@ const myObject = {};                 // this is also return the Empty Curley Bra
 
 // the main differance is that only singleton and the nonSingleton
 
+// we have also declare the key and value in outside the curley bracess 
 
+myObject.name="Anand";
+myObject.game="Cricket";
+myObject.id=1;
+
+console.log(myObject);
 
