@@ -34,6 +34,7 @@ console.log(myObject);
     };
 
     console.log(myObj.PersonalInfo);
+   // console.log(myObj.PersonalInfo.name);
 
     console.log("---------------------------------------------------------------------------------------------------------------");
        
@@ -47,8 +48,10 @@ console.log(myObject);
     
     //.assign Method
 
-   const obj4 = {...obj1,...obj2};
+   const obj4 = {...obj1,...obj2};   //spread Operator 
    console.log(obj4)
 
-   const obj5 = Object.assign({},obj1,obj2);
+   const obj5 = Object.assign({},obj1,obj2);  //assign method is also doing same function
    console.log(obj5);
+
+   // there are two ways to combine the Objects first is 1) Spread Operator and 2).assign method

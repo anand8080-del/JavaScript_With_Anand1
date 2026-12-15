@@ -45,11 +45,11 @@ info2.game="HolleyBall";
 
 console.log(info2.game);  // it will change the Actual Object value 
 
-// .freeze method in an Object
+ //.freeze method in an Object
 
-// if you want does not chage the value of objects then use this method .freeze
+// if you want does not change the value of objects then use this method .freeze
 
-//Object.freeze(info2);
+Object.freeze(info2);  // if use this method then then Object Not Changing 
 
 //info2.name="Ananda";
 // console.log(name);  //if you try to change the name then it will throw the:: Exception ReferenceError: name is not defined
